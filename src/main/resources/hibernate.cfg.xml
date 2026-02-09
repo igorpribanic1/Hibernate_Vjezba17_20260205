@@ -13,4 +13,5 @@
         <!-- Mapiranje entiteta -->
         <mapping class="org.example.model.Product"/>
     </session-factory>
+
 </hibernate-configuration>
